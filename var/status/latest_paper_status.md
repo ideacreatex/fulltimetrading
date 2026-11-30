@@ -3,7 +3,7 @@
 ## Что Происходит
 
 ALPACA PAPER | НОВЫЕ ПОКУПКИ ЗАБЛОКИРОВАНЫ
-Снимок: 2026-11-30 18:26:36 Нью-Йорк
+Снимок: 2026-11-30 18:41:44 Нью-Йорк
 У брокера: позиций 0, открытых заявок 0.
 Капитал $27,561.72; деньги на счёте $27,561.72.
 Лимит покупок брокера $55,123.44: может включать заёмные средства, это не бюджет новой сделки.
@@ -29,7 +29,7 @@ ALPACA PAPER | НОВЫЕ ПОКУПКИ ЗАБЛОКИРОВАНЫ
 
 ## Технические Подробности
 
-- Generated: `2026-11-30T23:26:36+00:00`
+- Generated: `2026-11-30T23:41:44+00:00`
 - Market open: `no`
 - Orders enabled: `yes`
 - Paper account guard: `verified`
@@ -56,11 +56,11 @@ ALPACA PAPER | НОВЫЕ ПОКУПКИ ЗАБЛОКИРОВАНЫ
 - none
 
 ## Recent Actions
-- `2026-11-30T23:25:54` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-11-30T23:24:51` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-11-30T23:23:49` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-11-30T23:22:46` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-11-30T23:21:43` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-11-30T23:20:41` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-11-30T23:19:39` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-11-30T23:18:37` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-11-30T23:41:29` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-11-30T23:40:26` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-11-30T23:39:24` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-11-30T23:38:22` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-11-30T23:37:19` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-11-30T23:36:17` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-11-30T23:35:15` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-11-30T23:34:12` `-` `monitor_heartbeat`: details_redacted_use_local_logs
