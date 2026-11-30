@@ -3,7 +3,7 @@
 ## Что Происходит
 
 ALPACA PAPER | НОВЫЕ ПОКУПКИ ЗАБЛОКИРОВАНЫ
-Снимок: 2026-11-28 17:48:42 Нью-Йорк
+Снимок: 2026-11-30 08:05:59 Нью-Йорк
 У брокера: позиций 0, открытых заявок 0.
 Капитал $27,561.72; деньги на счёте $27,561.72.
 Лимит покупок брокера $55,123.44: может включать заёмные средства, это не бюджет новой сделки.
@@ -29,7 +29,7 @@ ALPACA PAPER | НОВЫЕ ПОКУПКИ ЗАБЛОКИРОВАНЫ
 
 ## Технические Подробности
 
-- Generated: `2026-11-28T22:48:42+00:00`
+- Generated: `2026-11-30T13:05:59+00:00`
 - Market open: `no`
 - Orders enabled: `yes`
 - Paper account guard: `verified`
@@ -41,7 +41,7 @@ ALPACA PAPER | НОВЫЕ ПОКУПКИ ЗАБЛОКИРОВАНЫ
 - Hybrid-v4 runtime: `paused`
 - Hybrid-v4 health: `failed`
 - Hybrid-v4 health errors: `tactical_heartbeat_failed, tactical_cycle_failed, tactical_run_failed`
-- Telegram outbox: `0 pending, 0 failed pending, 292 delivered`
+- Telegram outbox: `0 pending, 0 failed pending, 294 delivered`
 - Hybrid reconciliation: `blocked_candidate_cycle`
 - Hybrid entry/add now: `blocked`
 - Hybrid entry/add reasons: `Отправка и исполнение проверяются отдельно от целей модели.`
@@ -56,11 +56,11 @@ ALPACA PAPER | НОВЫЕ ПОКУПКИ ЗАБЛОКИРОВАНЫ
 - none
 
 ## Recent Actions
-- `2026-11-28T22:47:44` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-11-28T22:46:41` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-11-28T22:45:37` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-11-28T22:44:35` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-11-28T22:43:32` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-11-28T22:42:30` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-11-28T22:41:27` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-11-28T22:40:25` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-11-30T13:05:24` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-11-30T13:04:22` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-11-30T13:03:20` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-11-30T13:02:18` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-11-30T13:01:15` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-11-30T13:00:13` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-11-30T12:59:11` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-11-30T12:58:09` `-` `monitor_heartbeat`: details_redacted_use_local_logs
