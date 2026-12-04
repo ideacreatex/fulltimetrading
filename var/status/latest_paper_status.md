@@ -3,7 +3,7 @@
 ## Что Происходит
 
 ALPACA PAPER | НОВЫЕ ПОКУПКИ ЗАБЛОКИРОВАНЫ
-Снимок: 2026-12-04 09:29:16 Нью-Йорк
+Снимок: 2026-12-04 09:44:24 Нью-Йорк
 У брокера: позиций 0, открытых заявок 0.
 Капитал $27,561.72; деньги на счёте $27,561.72.
 Лимит покупок брокера $55,123.44: может включать заёмные средства, это не бюджет новой сделки.
@@ -29,8 +29,8 @@ ALPACA PAPER | НОВЫЕ ПОКУПКИ ЗАБЛОКИРОВАНЫ
 
 ## Технические Подробности
 
-- Generated: `2026-12-04T14:29:16+00:00`
-- Market open: `no`
+- Generated: `2026-12-04T14:44:24+00:00`
+- Market open: `yes`
 - Orders enabled: `yes`
 - Paper account guard: `verified`
 - New production entries: `blocked`
@@ -41,11 +41,11 @@ ALPACA PAPER | НОВЫЕ ПОКУПКИ ЗАБЛОКИРОВАНЫ
 - Hybrid-v4 runtime: `paused`
 - Hybrid-v4 health: `failed`
 - Hybrid-v4 health errors: `tactical_heartbeat_failed, tactical_cycle_failed, tactical_run_failed`
-- Telegram outbox: `0 pending, 0 failed pending, 300 delivered`
+- Telegram outbox: `0 pending, 0 failed pending, 301 delivered`
 - Hybrid reconciliation: `blocked_candidate_cycle`
 - Hybrid entry/add now: `blocked`
 - Hybrid entry/add reasons: `Отправка и исполнение проверяются отдельно от целей модели.`
-- Telegram opening report key: `not_due`
+- Telegram opening report key: `portfolio-open:d1d8ddc9925b:2026-12-04:v3`
 - Telegram close report key: `portfolio-close:hybrid-v4-bull5-2026-09-15:2026-09-22`
 - Live review not before: `2026-10-16T13:41:18+00:00`
 
@@ -56,11 +56,11 @@ ALPACA PAPER | НОВЫЕ ПОКУПКИ ЗАБЛОКИРОВАНЫ
 - none
 
 ## Recent Actions
-- `2026-12-04T14:28:45` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-12-04T14:27:43` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-12-04T14:26:40` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-12-04T14:25:37` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-12-04T14:24:35` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-12-04T14:23:33` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-12-04T14:22:30` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-12-04T14:21:28` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-12-04T14:44:20` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-12-04T14:43:18` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-12-04T14:42:16` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-12-04T14:41:13` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-12-04T14:40:11` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-12-04T14:39:09` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-12-04T14:38:06` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-12-04T14:37:04` `-` `monitor_heartbeat`: details_redacted_use_local_logs
