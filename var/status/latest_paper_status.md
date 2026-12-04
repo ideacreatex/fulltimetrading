@@ -2,8 +2,8 @@
 
 ## Что Происходит
 
-ALPACA PAPER | СОСТОЯНИЕ НЕ ПОДТВЕРЖДЕНО
-Снимок: 2026-12-04 05:11:53 Нью-Йорк
+ALPACA PAPER | НОВЫЕ ПОКУПКИ ЗАБЛОКИРОВАНЫ
+Снимок: 2026-12-04 05:27:05 Нью-Йорк
 У брокера: позиций 0, открытых заявок 0.
 Капитал $27,561.72; деньги на счёте $27,561.72.
 Лимит покупок брокера $55,123.44: может включать заёмные средства, это не бюджет новой сделки.
@@ -13,15 +13,15 @@ ALPACA PAPER | СОСТОЯНИЕ НЕ ПОДТВЕРЖДЕНО
 Бот: новые покупки сейчас не разрешены или разрешение не подтверждено.
 Почему: Брокер сообщил окончательный статус заявки с неисполненным остатком. Это остановило новые покупки, но не означает закрытие имеющихся позиций.
 Что дальше: Сверить конкретную заявку, исполнения и стопы. Перезапуск не снимает эту паузу; повторять остаток вручную нельзя.
-Почему: Свежесть данных, принадлежность запуска или paper-счёт не подтверждены.
-Что дальше: Получить свежий проверенный снимок. Не делать вывод о нулевых позициях по отсутствующим данным.
 Почему: Запуск находится на защитной паузе. Даже свежий сигнал не разрешает новые покупки.
 Что дальше: Проверить сохранённую причину паузы и защиту фактических акций. Не сбрасывать историю и не снимать блокировку автоматически.
-Почему: Есть дополнительная блокировка: tactical_heartbeat_stale.
+Почему: Последний торговый цикл завершился с блокировкой или ошибкой. Это само по себе не доказывает, что сервис упал.
+Что дальше: Проверить причину цикла и heartbeat; сначала диагностика, затем восстановление при подтверждённом сбое.
+Почему: Есть дополнительная блокировка: unreconciled_cash_activity.
 Что дальше: Проверить локальную диагностику; разрешение не подтверждено.
 Остальные причины сохранены в полном JSON-отчёте.
 
-Расчёт модели: закрытие 2026-11-30; план на 2026-12-01.
+Расчёт модели: закрытие 2026-12-03; план на 2026-12-04.
 На наблюдении: PLTR, MSFT. Это лидеры рейтинга, НЕ заявка и НЕ факт покупки.
 Частей стратегии: 4 | модель предлагает пересмотр позиции; допуск проверяется отдельно.
 Частей стратегии: 8 | модель не планирует новую покупку.
@@ -29,7 +29,7 @@ ALPACA PAPER | СОСТОЯНИЕ НЕ ПОДТВЕРЖДЕНО
 
 ## Технические Подробности
 
-- Generated: `2026-12-04T10:11:53+00:00`
+- Generated: `2026-12-04T10:27:05+00:00`
 - Market open: `no`
 - Orders enabled: `yes`
 - Paper account guard: `verified`
@@ -40,8 +40,8 @@ ALPACA PAPER | СОСТОЯНИЕ НЕ ПОДТВЕРЖДЕНО
 - Buying power: `$55,123.44`
 - Hybrid-v4 runtime: `paused`
 - Hybrid-v4 health: `failed`
-- Hybrid-v4 health errors: `tactical_heartbeat_stale, tactical_heartbeat_pid_mismatch, tactical_heartbeat_failed, tactical_cycle_stale, tactical_cycle_failed, tactical_run_failed`
-- Telegram outbox: `0 pending, 0 failed pending, 298 delivered`
+- Hybrid-v4 health errors: `tactical_heartbeat_failed, tactical_cycle_failed, tactical_run_failed`
+- Telegram outbox: `0 pending, 0 failed pending, 300 delivered`
 - Hybrid reconciliation: `blocked_candidate_cycle`
 - Hybrid entry/add now: `blocked`
 - Hybrid entry/add reasons: `Отправка и исполнение проверяются отдельно от целей модели.`
@@ -56,11 +56,11 @@ ALPACA PAPER | СОСТОЯНИЕ НЕ ПОДТВЕРЖДЕНО
 - none
 
 ## Recent Actions
-- `2026-12-01T14:00:12` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-12-01T13:59:10` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-12-01T13:58:08` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-12-01T13:57:06` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-12-01T13:56:03` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-12-01T13:55:01` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-12-01T13:53:59` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-12-01T13:52:57` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-12-04T10:26:30` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-12-04T10:25:27` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-12-04T10:24:25` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-12-04T10:23:22` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-12-04T10:22:20` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-12-04T10:21:18` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-12-04T10:20:15` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-12-04T10:19:13` `-` `monitor_heartbeat`: details_redacted_use_local_logs
