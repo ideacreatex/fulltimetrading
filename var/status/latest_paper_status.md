@@ -3,7 +3,7 @@
 ## Что Происходит
 
 ALPACA PAPER | НОВЫЕ ПОКУПКИ ЗАБЛОКИРОВАНЫ
-Снимок: 2026-12-04 18:49:23 Нью-Йорк
+Снимок: 2026-12-04 19:04:31 Нью-Йорк
 У брокера: позиций 0, открытых заявок 0.
 Капитал $27,561.72; деньги на счёте $27,561.72.
 Лимит покупок брокера $55,123.44: может включать заёмные средства, это не бюджет новой сделки.
@@ -29,7 +29,7 @@ ALPACA PAPER | НОВЫЕ ПОКУПКИ ЗАБЛОКИРОВАНЫ
 
 ## Технические Подробности
 
-- Generated: `2026-12-04T23:49:23+00:00`
+- Generated: `2026-12-05T00:04:31+00:00`
 - Market open: `no`
 - Orders enabled: `yes`
 - Paper account guard: `verified`
@@ -41,7 +41,7 @@ ALPACA PAPER | НОВЫЕ ПОКУПКИ ЗАБЛОКИРОВАНЫ
 - Hybrid-v4 runtime: `paused`
 - Hybrid-v4 health: `failed`
 - Hybrid-v4 health errors: `tactical_heartbeat_failed, tactical_signal_refresh_failed, tactical_cycle_failed, tactical_run_failed`
-- Telegram outbox: `0 pending, 0 failed pending, 301 delivered`
+- Telegram outbox: `0 pending, 0 failed pending, 302 delivered`
 - Hybrid reconciliation: `blocked_candidate_cycle`
 - Hybrid entry/add now: `blocked`
 - Hybrid entry/add reasons: `Отправка и исполнение проверяются отдельно от целей модели.`
@@ -56,11 +56,11 @@ ALPACA PAPER | НОВЫЕ ПОКУПКИ ЗАБЛОКИРОВАНЫ
 - none
 
 ## Recent Actions
-- `2026-12-04T23:48:59` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-12-04T23:47:56` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-12-04T23:46:54` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-12-04T23:45:52` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-12-04T23:44:50` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-12-04T23:43:48` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-12-04T23:42:45` `-` `monitor_heartbeat`: details_redacted_use_local_logs
-- `2026-12-04T23:41:43` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-12-05T00:03:30` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-12-05T00:02:28` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-12-05T00:01:26` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-12-05T00:00:23` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-12-04T23:59:21` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-12-04T23:58:19` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-12-04T23:57:17` `-` `monitor_heartbeat`: details_redacted_use_local_logs
+- `2026-12-04T23:56:15` `-` `monitor_heartbeat`: details_redacted_use_local_logs
